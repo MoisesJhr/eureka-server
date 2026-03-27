@@ -1,0 +1,9 @@
+server:
+  port: 8761 # El puerto estándar de Eureka
+
+eureka:
+  instance:
+    hostname: localhost
+  client:
+    register-with-eureka: false # Como él es el jefe, no se registra a sí mismo
+    fetch-registry: false       # Tampoco necesita buscar a otros jefes
